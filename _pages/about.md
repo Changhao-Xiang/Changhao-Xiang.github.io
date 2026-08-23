@@ -29,6 +29,12 @@ My research interests include **multimodal large language models** and **visual 
 
 # 📑 Publications
 
+<div class="paper-box">
+  <div class="paper-box-image">
+    <img src="/images/paper-openvistool.png" alt="OpenVisTool overview" loading="lazy" style="width: 100%; height: auto;">
+  </div>
+  <div class="paper-box-text" markdown="1">
+
 ### OpenVisTool: An Open Recipe for Synthesizing Instructive Visual Tool-Use Trajectories
 
 **Changhao Xiang\***, Shilin Zhang\*, Zheng Ma, Kanzhi Cheng, Ruize Ma, Yi Feng, Jianbing Zhang, Zhi Wang, Zhen Wu, Xinyu Dai, Lewei Lu
@@ -36,6 +42,15 @@ My research interests include **multimodal large language models** and **visual 
 *arXiv preprint, 2026*
 
 [[Paper]](https://arxiv.org/abs/2608.08557) [[Code]](https://github.com/Changhao-Xiang/OpenVisTool)
+
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <img src="/images/paper-mmcs.png" alt="MultiModal Code-Switching overview" loading="lazy" style="width: 100%; height: auto;">
+  </div>
+  <div class="paper-box-text" markdown="1">
 
 ### MultiModal Code-Switching: Interleaving Visual Objects into Language for Explicit Object-Level Alignment
 
@@ -45,6 +60,15 @@ My research interests include **multimodal large language models** and **visual 
 
 [[Paper]](https://arxiv.org/abs/2608.11167) [[Code]](https://github.com/Changhao-Xiang/MM-CodeSwitch)
 
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <img src="/images/paper-gepbench.png" alt="GePBench construction pipeline" loading="lazy" style="width: 100%; height: auto;">
+  </div>
+  <div class="paper-box-text" markdown="1">
+
 ### GePBench: Evaluating Fundamental Geometric Perception for Multimodal Large Language Models
 
 Shangyu Xing\*, **Changhao Xiang\***, Yuteng Han, Yifan Yue, Zhen Wu, Xinyu Liu, Zhangtai Wu, Fei Zhao, Xinyu Dai
@@ -52,6 +76,9 @@ Shangyu Xing\*, **Changhao Xiang\***, Yuteng Han, Yifan Yue, Zhen Wu, Xinyu Liu,
 *ICML 2026*
 
 [[Paper]](https://arxiv.org/abs/2412.21036) [[Code]](https://github.com/Changhao-Xiang/GePBench)
+
+  </div>
+</div>
 
 # 📖 Education
 
