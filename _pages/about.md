@@ -23,6 +23,7 @@ My research interests include **multimodal large language models** and **visual 
 
 # 🔥 News
 
+- *2026.12*: [OpenVisTool](https://arxiv.org/abs/2608.08557) was accepted to **AAAI 2027**.
 - *2026.08*: [MultiModal Code-Switching](https://arxiv.org/abs/2608.11167) was accepted to **EMNLP 2026 Main**.
 - *2026.08*: Released [OpenVisTool](https://arxiv.org/abs/2608.08557), an open framework for synthesizing instructive visual tool-use trajectories.
 - *2026.05*: [GePBench](https://arxiv.org/abs/2412.21036) was accepted to **ICML 2026**.
@@ -39,7 +40,7 @@ My research interests include **multimodal large language models** and **visual 
 
 **Changhao Xiang\***, Shilin Zhang\*, Zheng Ma, Kanzhi Cheng, Ruize Ma, Yi Feng, Jianbing Zhang, Zhi Wang, Zhen Wu, Xinyu Dai, Lewei Lu
 
-*arXiv preprint, 2026*
+*AAAI 2027*
 
 [[Paper]](https://arxiv.org/abs/2608.08557) [[Code]](https://github.com/Changhao-Xiang/OpenVisTool)
 
