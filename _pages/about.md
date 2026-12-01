@@ -88,5 +88,5 @@ Shangyu Xing\*, **Changhao Xiang\***, Yuteng Han, Yifan Yue, Zhen Wu, Xinyu Liu,
 
 # 💻 Internships
 
-- *2026.06 - Present*, **ByteDance**.
+- *2026.06 - 2026.10*, **ByteDance**.
 - *2025.11 - 2026.05*, **SenseTime Research**.
